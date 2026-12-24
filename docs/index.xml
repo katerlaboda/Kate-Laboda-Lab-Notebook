@@ -46,6 +46,23 @@ font-style: inherit;">1</span></span></code></pre></div></div>
   <media:content url="https://katelaboda.github.io/posts/post-with-code/image.jpg" medium="image" type="image/jpeg" height="96" width="144"/>
 </item>
 <item>
+  <title>First Post</title>
+  <dc:creator>Kate Laboda</dc:creator>
+  <link>https://katelaboda.github.io/posts/first-post/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+
+
+
+ ]]></description>
+  <guid>https://katelaboda.github.io/posts/first-post/</guid>
+  <pubDate>Wed, 23 Dec 2026 08:00:00 GMT</pubDate>
+</item>
+<item>
   <title>Welcome To My Blog</title>
   <dc:creator>Tristan O&#39;Malley</dc:creator>
   <link>https://katelaboda.github.io/posts/welcome/</link>

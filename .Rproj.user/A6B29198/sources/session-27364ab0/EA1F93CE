@@ -1,0 +1,28 @@
+{
+    "id": "EA1F93CE",
+    "path": "~/Documents/GitHub/katelabodalabnotebook/posts/first-post/index.qmd",
+    "project_path": "posts/first-post/index.qmd",
+    "type": "quarto_markdown",
+    "hash": "3614787668",
+    "contents": "",
+    "dirty": false,
+    "created": 1798075382552.0,
+    "source_on_save": false,
+    "relative_order": 3,
+    "properties": {
+        "rmdVisualMode": "true",
+        "rmdVisualWrapConfigured": "true",
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "5,0",
+        "scrollLine": "0"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1798075595,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1798075595081,
+    "read_only": false,
+    "read_only_alternatives": []
+}
