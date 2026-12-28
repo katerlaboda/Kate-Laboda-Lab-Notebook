@@ -3,10 +3,10 @@ title: "Flooding the Lab"
 description: "We didn't actually flood the lab. But today was an introduction to the self-draining, sloping floors of the wet lab."
 author: "Kate Laboda"
 date: "12/28/2026"
-draft: true
+draft: false
 ---
 
-##Flooding the Lab: Getting acquainted with the flow-through shelves
+### Flooding the Lab: Getting acquainted with the flow-through shelves
 
 I came into lab briefly today to help set up a mock experiment in the flow-through shelves of the wet lab.
 We cleaned out the system to minor catastrophe. Here's a pro tip: stuff the little blue tubes back into the pipes before turning the system back on. Also, don't be afraid to use the paper towels.
@@ -16,9 +16,11 @@ Dr. Roberts and I then set up three rows of four containers each. We placed the 
 We will keep the oysters in these containers for about a week and then observe survival. From there, we can start manipulating environments and running resazurin assays. This will likely mean temperature: putting heaters in one row, keeping one row ambient, and putting ice cubes in the next.
 
 Another thing I'd like to look at:
+
   - physical manipulation: does tubing oysters have an effect on metabolism (look at various time points post tube or after various durations of tubing)
   
 Questions about system:
+
   - how does flow rate differ? Does this affect survival?
   - what is an ideal feeding schedule?
   - what is ideal density of oyster seed in each container?
