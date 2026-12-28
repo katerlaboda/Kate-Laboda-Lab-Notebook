@@ -1,4 +1,3 @@
-
 ---
 title: "First Post"
 description: "This is my first post in my Lab Notebook. I'm trying to work out the kinks, so let's see how this goes."
@@ -8,20 +7,18 @@ draft: false
 ---
 
 ### First Lab Notebook Post
+
 This is my first attempt at writing a notebook post.
 
 I went into lab today and worked on some introductory tasks:
 
 - lab space walk-through
 - first resazurin assay run
-    - 1 plate (11 oysters, 1 blank) with three run times: 0.0, 0.5, and 1 hr
-    - uploaded plate data and field spreadsheet to phenotypic-plasticity github
-    
-It took a few tries to upload the data correctly into github. One hurdle was that I had rows in the "sizes" and "survival" tabs for the blank well--there shouldn't have been a place for the blanks, I just had to go back and delete those rows. Besides this, the other hurdles were mostly just being unfamiliar with file type and correct storage for these files (for example: the Experiment.exp file should not be included in the raw data folder). I think these mistakes will be solved with repeated data entries. 
+  - 1 plate (11 oysters, 1 blank) with three run times: 0.0, 0.5, and 1 hr
+  - uploaded plate data and field spreadsheet to phenotypic-plasticity github
+
+It took a few tries to upload the data correctly into github. One hurdle was that I had rows in the "sizes" and "survival" tabs for the blank well--there shouldn't have been a place for the blanks, I just had to go back and delete those rows. Besides this, the other hurdles were mostly just being unfamiliar with file type and correct storage for these files (for example: the Experiment.exp file should not be included in the raw data folder). I think these mistakes will be solved with repeated data entries.
 
 Suggestions on protocol: there is a lot of information and sometimes finding the correct information is difficult/confusing (ex. the exclusion of blank wells in the spreadsheet should be more clear). Streamlining the protocol would be beneficial. There could also be more clarity on differences between the field data sheet and the Excel spreadsheet. There seemed to be extra information in the Excel spreadsheet that was not included in the field data sheet (ex. excitation wavelength--also unclear if this is a fixed/known variable or not). This made data entry into the computer a bit clunky.
 
 Further questions on protocol: What are examples of entries in the "deviations from SOP" portion of the spreadsheet?
-
-  
-
